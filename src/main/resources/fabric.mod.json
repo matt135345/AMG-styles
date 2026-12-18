@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "amgstyle",
+  "version": "${version}",
+  "name": "AMG Style",
+  "description": "Cosmetic- und Texturepack-Mod: eigenes Style-Menue, dauerhafter Pack-Import, Hit Color, HUD und Effekte. Oeffnen mit B.",
+  "authors": ["AMG"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["amg.style.AmgStyle"]
+  },
+  "mixins": ["amgstyle.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
